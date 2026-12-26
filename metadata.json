@@ -1,0 +1,6 @@
+{
+  "name": "Security Workbench",
+  "description": "Nền tảng công cụ kiểm tra bảo mật tự phục vụ và dịch vụ đánh giá an toàn hệ thống có bằng chứng dành cho doanh nghiệp Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
